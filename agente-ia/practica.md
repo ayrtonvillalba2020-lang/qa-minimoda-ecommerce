@@ -55,7 +55,7 @@ Pasos:
 8.	Hacer click en el botón “Crear cuenta”.
 Resultado Esperado: La página muestra un mensaje con el siguiente texto «¡Registro exitoso! Bienvenido/a a MiniModa, Jorge Iván Castro. Te enviamos un email de bienvenida (ver Bandeja).»
 Prioridad: ALTA.
-- Evidencia: `qase-MM-4-registro-alta-exitosa.png`
+- Evidencia: ![Alta exitosa](evidencias/qase-MM-4-registro-alta-exitosa.png)
 
 ### Identificador: PM-2
 Registro: Rechazar registro de usuario con mail de formato inválido.
@@ -71,7 +71,7 @@ Pasos:
 8.	Hacer click en el botón “Crear cuenta”.
 Resultado Esperado: La página no debería permitir el registro del usuario ni mostrar el mensaje de registro exitoso, y debería indicar que el email tiene un formato inválido.
 Prioridad: ALTA.
-- Evidencia: `qase-MM-2-email-invalido.png`
+- Evidencia: ![Email inválido](evidencias/qase-MM-2-email-invalido.png)
 
 ### Identificador: PM-3
 Registro: verificar que no se pueda cambiar el nombre una vez ya registrado.
@@ -83,7 +83,7 @@ Pasos:
 4.	Observar el mensaje de bienvenida mostrado en pantalla y revisar la bandeja de entrada..
 Resultado Esperado: el mensaje de bienvenida no debería cambiar y la página no debería permitir un registro nuevo con un mail que ya fue registrado.
 Prioridad: ALTA.
-- Evidencia: `qase-MM-3-no-cambiar-nombre.png`
+- Evidencia: ![No cambiar nombre](evidencias/qase-MM-3-no-cambiar-nombre.png)
 
 ## 7. Mapa del harness
 | Pieza | En lo que usé |
