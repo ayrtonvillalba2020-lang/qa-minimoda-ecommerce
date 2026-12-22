@@ -16,5 +16,5 @@ Riesgos de calidad basados en ISO/IEC 25010.
 | 10 | Portabilidad | Tablas, modales o botones de compra pueden recortarse o superponerse en pantallas móviles angostas. | Sí | Verificable en un dispositivo móvil real. |
 
 ## 2. Riesgos propios (2)
-- **Adecuación funcional:** El checkout permite confirmar una compra sin haber seleccionado un producto. — Evidencia: `../evidence/checkout-compra-sin-productos.png`
-- **Adecuación funcional:** El checkout permite hacer una compra usando los mismos datos pero cambiando el nombre del comprador. — Evidencia: `../evidence/checkout-mismos-datos-otro-nombre.png`
+- **Adecuación funcional:** El checkout permite confirmar una compra sin haber seleccionado un producto. — Evidencia: `[checkout-compra-sin-productos.png](../evidence/checkout-compra-sin-productos.png)`
+- **Adecuación funcional:** El checkout permite hacer una compra usando los mismos datos pero cambiando el nombre del comprador. — Evidencia: `[checkout-mismos-datos-otro-nombre.png](../evidence/checkout-mismos-datos-otro-nombre.png)`
