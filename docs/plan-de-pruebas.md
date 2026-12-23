@@ -12,6 +12,8 @@ Aplicación bajo prueba: [MiniModa](https://minimoda-navy.vercel.app)
 | Fernando | Frontend | Interfaz web (HTML, CSS, JS / React / Next.js) |
 | Maritza | Backend | Carrito, pagos, cuotas y base de datos |
 | Marta | Mobile | Experiencia de compra desde el celular |
+| Damián | DevOps / Release | Despliegue en staging y entornos |
+| Quique | QA Tester | Reporte de bugs, re-testeo y cierre del ciclo |
 
 ## Mapa por sección
 | Elemento / Vista | Rol responsable | Qué probaría un QA |
@@ -19,32 +21,19 @@ Aplicación bajo prueba: [MiniModa](https://minimoda-navy.vercel.app)
 | Catálogo y filtros | Úrsula, Fernando, Maritza | Que los filtros apliquen bien, tope de stock y prendas sin stock no se agreguen | 
 | Carrito | Fernando, Maritza | Que los productos sumen/resten bien, respete stock y no deje avanzar vacío | 
 | Checkout | Andrés, Fernando, Maritza, Úrsula | Que valide campos/tarjetas y no haga bypass | 
-| Confirmación y Bandeja | Maritza, Quique | Que guarde la orden, envíe email y limpie el carrito | 
+| Confirmación y Bandeja | Maritza | Que guarde la orden, envíe email y limpie el carrito | 
 | Responsive / Mobile | Marta | Que no desborden formularios ni botones en celular | 
 
 ## Recorrido del bug «Pagar» por rol
-- **Clara (Clienta):** define negocio/alcance (demo vs. cobro real).
-- **Andrés (Analista):** define criterios de aceptación de pago y validaciones.
-- **Alicia (Arquitecta):** define límites de arquitectura entre UI, validación y órdenes.
-- **Úrsula (UX/UI):** diseña estados del botón y mensajes de error/bypass.
-- **Fernando (Frontend):** envía el formulario y muestra respuesta o bloqueo.
-- **Maritza (Backend):** valida/procesa el pago y emite la orden.
-- **Quique (QA Tester):** reporta el bug «Pagar», verifica el fix y cierra el ciclo.
-- **Marta (Mobile):** valida el flujo en pantalla móvil.
+- **Quique (QA Tester):** detecta y reporta el bug «Pagar» con evidencia.
+- **Pablo (Product Manager):** revisa el reporte, define la prioridad y asigna el bug para su resolución.
+- **Maritza (Backend):** investiga y corrige el fallo en el flujo de carrito y pagos.
+- **Damián (DevOps):** despliega el fix en el entorno de pruebas/staging y avisa que está listo para validar.
+- **Quique (QA):** re-prueba el botón Pagar en el entorno desplegado, confirma que funciona y cierra el bug.
 
-## Flujo del bug «Pagar» en 5 pasos
-```text
-[1. Reporte]      Quique reporta el bug "Pagar"
-       │
-       ▼
-[2. Asignación]    Se asigna el bug → Maritza lo toma
-       │
-       ▼
-[3. En progreso]   Maritza corrige el problema
-       │
-       ▼
-[4. Listo p/ test] Maritza avisa a Quique que ya está corregido
-       │
-       ▼
-[5. Cierre]        Quique verifica que se corrigió y cierra el ciclo del bug
-```
+## Alcance
+- **Dentro del alcance:** catálogo, filtros, carrito y checkout usando datos/tarjetas de prueba.
+- **Fuera del alcance:**  pruebas de carga, pagos reales y seguridad.
+
+## Uso de la IA
+La IA realiza borradores mientras que yo reviso y decido que está bien (ver [docs/uso-de-ia.md](./uso-de-ia.md)).
