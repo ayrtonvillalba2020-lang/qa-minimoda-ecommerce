@@ -1,5 +1,5 @@
 ﻿# Uso de IA en este proyecto
-Regla: la IA propone, yo verifico en la app y decido. Nunca le paso datos personales, claves ni información de clientes o de mi trabajo.
+La IA propone, yo verifico en la app y decido. Nunca le paso datos personales, claves ni información de clientes o de mi trabajo.
 
 | Fecha | Para qué | Qué le pedí | Qué hizo mal | Cómo lo corregí | Cómo lo verifiqué |
 |---|---|---|---|---|---|
