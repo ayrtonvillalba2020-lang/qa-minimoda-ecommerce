@@ -18,3 +18,6 @@ Riesgos de calidad basados en ISO/IEC 25010.
 ## 2. Riesgos propios (2)
 - **Adecuación funcional:** El checkout permite confirmar una compra sin haber seleccionado un producto. — Evidencia: [checkout-compra-sin-productos.png](../evidence/checkout-compra-sin-productos.png)
 - **Adecuación funcional:** El checkout permite hacer una compra usando los mismos datos pero cambiando el nombre del comprador. — Evidencia: [checkout-mismos-datos-otro-nombre.png](../evidence/checkout-mismos-datos-otro-nombre.png)
+
+## Uso de IA
+- La IA propone, yo verifico en la app y decido. Nunca le paso datos personales, claves ni información de clientes o de mi trabajo [docs/uso-de-ia.md](./uso-de-ia.md).
