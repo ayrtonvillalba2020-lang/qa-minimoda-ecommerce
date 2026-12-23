@@ -2,7 +2,7 @@
 
 Aplicación bajo prueba: [MiniModa](https://minimoda-navy.vercel.app)
 
-## Equipo principal (7 roles)
+## Equipo principal (10 roles)
 | Persona | Rol | Responsabilidad principal |
 | :--- | :--- | :--- |
 | Clara | Clienta | Idea y presupuesto |
@@ -14,6 +14,7 @@ Aplicación bajo prueba: [MiniModa](https://minimoda-navy.vercel.app)
 | Marta | Mobile | Experiencia de compra desde el celular |
 | Damián | DevOps / Release | Despliegue en staging y entornos |
 | Quique | QA Tester | Reporte de bugs, re-testeo y cierre del ciclo |
+| Pablo | Product Manager | Priorización y qué va primero según el negocio |
 
 ## Mapa por sección
 | Elemento / Vista | Rol responsable | Qué probaría un QA |
