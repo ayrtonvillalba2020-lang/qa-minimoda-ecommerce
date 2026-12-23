@@ -5,5 +5,5 @@
 
 ## Cómo trabajo con IA
 - La IA me da un borrador; yo decido qué sirve, lo verifico en la app y sumo lo que no vio.
-- El checkout permite confirmar una compra sin haber seleccionado un producto.
+- **Lo que la IA no vio:** El checkout permite confirmar una compra sin haber seleccionado un producto.
 - Nunca le paso datos personales, claves ni información de clientes o de mi trabajo.
