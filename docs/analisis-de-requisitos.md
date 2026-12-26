@@ -30,3 +30,5 @@ Entonces se muestran los 12 productos de la tienda.
 - ¿Los talles se corresponden directamente con el rango de edad del filtro, o existen umbrales mínimos y máximos por segmento que definan a partir de qué edad aparecen ciertos talles?
 - ¿Existe un umbral de tiempo de respuesta esperado para el filtro?
 
+## Uso de la IA
+- Registro de uso de IA: [docs/uso-de-ia.md](uso-de-ia.md)
